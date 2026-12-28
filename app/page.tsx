@@ -155,14 +155,14 @@ export default function HomePage() {
     return haystack.includes(query.toLowerCase());
   }), [users, query]);
 
-  if (loading) return <main className="loading-screen"><div className="logo">Z</div><p>Connecting to ZENO…</p></main>;
+  if (loading) return <main className="loading-screen"><img className="logo" src="/zeno-logo.png" alt="ZENO" /><p>Connecting to ZENO…</p></main>;
   if (!session) return <main className="loading-screen"><p>Opening secure sign-in…</p></main>;
 
   return (
     <main className="app-shell">
       <aside className={`sidebar ${drawer ? 'open' : ''}`}>
         <div className="brand">
-          <div className="logo small">Z</div>
+          <img className="logo small" src="/zeno-logo.png" alt="ZENO" />
           <div><b>ZENO</b><small>CHATTING HUB</small></div>
           <button className="close mobile-only" onClick={() => setDrawer(false)} aria-label="Close menu"><X/></button>
         </div>
