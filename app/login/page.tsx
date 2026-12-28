@@ -68,7 +68,7 @@ export default function LoginPage() {
     <main className="auth-wrap">
       <Link className="auth-back" href="/"><ArrowLeft size={16} /> Back to hub</Link>
       <section className="auth-card">
-        <div className="logo auth-logo">Z</div>
+        <img className="logo auth-logo" src="/zeno-logo.png" alt="ZENO emblem" />
         <p className="eyebrow center">CHAT · CONNECT · SHARE</p>
         <h1>Welcome back</h1>
         <p className="auth-subtitle">Sign in to continue to ZENO.</p>
