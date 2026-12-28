@@ -60,7 +60,7 @@ export default function SignupPage() {
     <main className="auth-wrap">
       <Link className="auth-back" href="/"><ArrowLeft size={16}/> Back to hub</Link>
       <section className="auth-card">
-        <div className="logo auth-logo">Z</div>
+        <img className="logo auth-logo" src="/zeno-logo.png" alt="ZENO emblem" />
         <p className="eyebrow center">YOUR SPACE STARTS HERE</p>
         <h1>Create account</h1>
         <p className="auth-subtitle">Join ZENO and start a real conversation.</p>
